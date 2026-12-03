@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+      <data name="Control_DisplayName" xml:space="preserve">
+    <value>Grelha de Registos Ordenados</value>
+  </data>
+  <data name="Control_Description" xml:space="preserve">
+    <value>Substitui uma subgrid e permite reordenar os registos por arrastar e largar. A posição é guardada numa coluna Número Inteiro de cada registo.</value>
+  </data>
+  <data name="Records_DisplayName" xml:space="preserve">
+    <value>Registos</value>
+  </data>
+  <data name="Records_Description" xml:space="preserve">
+    <value>Os registos e as colunas visíveis vêm da vista da subgrid. A vista deve incluir todos os registos da sequência. O controlo ordena os registos pela coluna de ordem.</value>
+  </data>
+  <data name="OrderColumn_DisplayName" xml:space="preserve">
+    <value>Coluna de ordem</value>
+  </data>
+  <data name="OrderColumn_Description" xml:space="preserve">
+    <value>Coluna Número Inteiro da tabela da subgrid onde se guarda a posição de cada registo (por exemplo nl_order).</value>
+  </data>
+  <data name="ShowMoveButtons_DisplayName" xml:space="preserve">
+    <value>Mostrar botões de mover</value>
+  </data>
+  <data name="ShowMoveButtons_Description" xml:space="preserve">
+    <value>Mostra os botões de seta para cima e para baixo no fim de cada linha. Escolha Não para reordenar só por arrastar (quem usa teclado continua a poder usar Alt+Cima/Baixo).</value>
+  </data>
+  <data name="ShowMoveButtons_Yes" xml:space="preserve">
+    <value>Sim</value>
+  </data>
+  <data name="ShowMoveButtons_No" xml:space="preserve">
+    <value>Não</value>
+  </data>
+  <data name="Grid_Label" xml:space="preserve">
+    <value>{0} - lista ordenada</value>
+  </data>
+  <data name="Grid_Instructions" xml:space="preserve">
+    <value>Para alterar a ordem, arraste uma linha pela pega ou use Alt+Cima e Alt+Baixo na linha com foco. As alterações são gravadas de imediato.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>A carregar registos…</value>
+  </data>
+  <data name="Empty" xml:space="preserve">
+    <value>Não há registos para mostrar.</value>
+  </data>
+  <data name="Row_NoName" xml:space="preserve">
+    <value>(sem nome)</value>
+  </data>
+  <data name="Row_Label" xml:space="preserve">
+    <value>{0}, posição {1} de {2}</value>
+  </data>
+  <data name="Position_Empty" xml:space="preserve">
+    <value>Sem posição gravada</value>
+  </data>
+  <data name="Column_Move" xml:space="preserve">
+    <value>Mover</value>
+  </data>
+  <data name="Action_DragHandle" xml:space="preserve">
+    <value>Arraste para reordenar</value>
+  </data>
+  <data name="Action_MoveUp" xml:space="preserve">
+    <value>Mover {0} para cima</value>
+  </data>
+  <data name="Action_MoveDown" xml:space="preserve">
+    <value>Mover {0} para baixo</value>
+  </data>
+  <data name="Action_Normalize" xml:space="preserve">
+    <value>Normalizar ordem</value>
+  </data>
+  <data name="Action_Dismiss" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="Select_Row" xml:space="preserve">
+    <value>Selecionar {0}</value>
+  </data>
+  <data name="Select_All" xml:space="preserve">
+    <value>Selecionar todos</value>
+  </data>
+  <data name="Footer_Count" xml:space="preserve">
+    <value>{0} registo(s)</value>
+  </data>
+  <data name="Footer_Selected" xml:space="preserve">
+    <value>{0} selecionado(s)</value>
+  </data>
+  <data name="Status_AlreadyNormalized" xml:space="preserve">
+    <value>A ordem já está normalizada (1 a {0}).</value>
+  </data>
+  <data name="Error_LoadTitle" xml:space="preserve">
+    <value>Não foi possível carregar os registos.</value>
+  </data>
+  <data name="Error_SaveTitle" xml:space="preserve">
+    <value>A ordem não foi gravada.</value>
+  </data>
+  <data name="Error_SaveNothing" xml:space="preserve">
+    <value>Nenhuma escrita foi confirmada. A aguardar que a lista seja recarregada.</value>
+  </data>
+  <data name="Error_SavePartial" xml:space="preserve">
+    <value>Só {0} de {1} registo(s) foram atualizados antes do erro. Aguarde que a lista seja recarregada. Depois verifique a ordem e use “Normalizar ordem” se for preciso.</value>
+  </data>
+  <data name="Error_ConflictTitle" xml:space="preserve">
+    <value>A lista foi alterada entretanto.</value>
+  </data>
+  <data name="Error_Conflict" xml:space="preserve">
+    <value>{0} registo(s) mudaram de posição desde que a lista foi carregada, por isso nada foi gravado. Aguarde que a lista seja recarregada antes de tentar novamente.</value>
+  </data>
+  <data name="Error_Details" xml:space="preserve">
+    <value>Detalhes: {0}</value>
+  </data>
+  <data name="Block_Title" xml:space="preserve">
+    <value>A reordenação não está disponível.</value>
+  </data>
+  <data name="Block_missingOrderColumn" xml:space="preserve">
+    <value>A coluna de ordem não está configurada. No designer do formulário, abra as definições do componente desta subgrid e escolha uma coluna Número Inteiro em “Coluna de ordem”.</value>
+  </data>
+  <data name="Block_readOnly" xml:space="preserve">
+    <value>Esta lista é só de leitura.</value>
+  </data>
+  <data name="Block_partialData" xml:space="preserve">
+    <value>Só {0} de {1} registos estão carregados. Gravar uma ordem com base em parte da lista pode deixá-la inconsistente. O controlo suporta até {2} registos por lista.</value>
+  </data>
+  <data name="Block_partialDataUnknown" xml:space="preserve">
+    <value>Nem todos os registos desta lista estão carregados ({0} visíveis). Gravar uma ordem com base em parte da lista pode deixá-la inconsistente. O controlo suporta até {1} registos por lista.</value>
+  </data>
+  <data name="Block_filtered" xml:space="preserve">
+    <value>A lista está filtrada e pode não mostrar todos os registos da sequência. Limpe o filtro para reordenar.</value>
+  </data>
+  <data name="Health_Irregular" xml:space="preserve">
+    <value>Há posições vazias ou repetidas.</value>
+  </data>
+  <data name="Health_Gaps" xml:space="preserve">
+    <value>As posições não estão numeradas de 1 a {0}.</value>
+  </data>
+  <data name="Confirm_RenumberTitle" xml:space="preserve">
+    <value>Renumerar a lista?</value>
+  </data>
+  <data name="Confirm_RenumberText" xml:space="preserve">
+    <value>Esta lista tem posições vazias ou repetidas. Para aplicar o movimento, {0} registo(s) vão receber uma nova posição (1 a {1}), incluindo registos que não moveu.</value>
+  </data>
+  <data name="Confirm_NormalizeTitle" xml:space="preserve">
+    <value>Normalizar ordem?</value>
+  </data>
+  <data name="Confirm_NormalizeText" xml:space="preserve">
+    <value>{0} registo(s) vão ser renumerados para que a lista vá de 1 a {1}, mantendo a ordem apresentada.</value>
+  </data>
+  <data name="Confirm_Continue" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="Confirm_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Announce_Moved" xml:space="preserve">
+    <value>{0} movido para a posição {1} de {2}.</value>
+  </data>
+  <data name="Error_PlanChanged" xml:space="preserve">
+    <value>A lista ou a disponibilidade para reordenar mudou antes do início da escrita. Nada foi gravado. Verifique a lista atual e tente novamente.</value>
+  </data>
+  <data name="Error_Operation" xml:space="preserve">
+    <value>Não foi possível concluir a operação. Verifique a lista antes de tentar novamente.</value>
+  </data>
+  <data name="Error_RefreshTitle" xml:space="preserve">
+    <value>Não foi possível confirmar a ordem gravada.</value>
+  </data>
+  <data name="Error_Refresh" xml:space="preserve">
+    <value>A reordenação está suspensa porque ainda não foram recebidos dados atualizados. As escritas podem já ter sido gravadas. Use Atualizar na barra da subgrid; se o carregamento continuar, reabra o formulário. Não repita o movimento até aparecer a lista atual.</value>
+  </data>
+  <data name="Error_RefreshChanged" xml:space="preserve">
+    <value>A lista recarregada difere da ordem esperada. Estão apresentados os dados atuais do servidor. Verifique-os antes de fazer outra alteração.</value>
+  </data>
+  <data name="Status_Refreshed" xml:space="preserve">
+    <value>Foram recebidos dados atualizados. Verifique a ordem antes de continuar.</value>
+  </data>
+  <data name="Grid_NavigationInstructions" xml:space="preserve">
+    <value>Use Cima e Baixo para focar uma linha, Espaço para a selecionar e Enter para a abrir. Tab acede aos links de registos relacionados da linha ativa; Enter abre o link. Escape regressa à linha. Tab após o último link sai da grelha.</value>
+  </data>
+  <data name="Error_Open" xml:space="preserve">
+    <value>Não foi possível abrir o registo. Tente novamente; se o problema continuar, verifique o seu acesso ao registo.</value>
+  </data>
+  <data name="Block_filterUnknown" xml:space="preserve">
+    <value>Não foi possível verificar os filtros. A reordenação está suspensa para evitar alterar uma sequência incompleta. Atualize a subgrid e tente novamente.</value>
+  </data>
+  <data name="Block_tooManyRows" xml:space="preserve">
+    <value>Esta lista contém {0} registos carregados. A reordenação suporta no máximo {1}, mesmo que todos os registos estejam carregados.</value>
+  </data>
+</root>

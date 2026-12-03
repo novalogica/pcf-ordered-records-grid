@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+      <data name="Control_DisplayName" xml:space="preserve">
+    <value>Ordered Records Grid</value>
+  </data>
+  <data name="Control_Description" xml:space="preserve">
+    <value>Replaces a subgrid and lets users reorder its records by drag-and-drop. The position is stored in a Whole Number column of each record.</value>
+  </data>
+  <data name="Records_DisplayName" xml:space="preserve">
+    <value>Records</value>
+  </data>
+  <data name="Records_Description" xml:space="preserve">
+    <value>Records and visible columns come from the subgrid's view. The view must include every record of the sequence. The control sorts the records by the order column itself.</value>
+  </data>
+  <data name="OrderColumn_DisplayName" xml:space="preserve">
+    <value>Order column</value>
+  </data>
+  <data name="OrderColumn_Description" xml:space="preserve">
+    <value>Whole Number column of the subgrid's table where the position of each record is stored (for example nl_order).</value>
+  </data>
+  <data name="ShowMoveButtons_DisplayName" xml:space="preserve">
+    <value>Show move buttons</value>
+  </data>
+  <data name="ShowMoveButtons_Description" xml:space="preserve">
+    <value>Show the up and down arrow buttons at the end of each row. Choose No to reorder by drag-and-drop only (keyboard users can still use Alt+Up/Down).</value>
+  </data>
+  <data name="ShowMoveButtons_Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="ShowMoveButtons_No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Grid_Label" xml:space="preserve">
+    <value>{0} - ordered list</value>
+  </data>
+  <data name="Grid_Instructions" xml:space="preserve">
+    <value>To change the order, drag a row by its handle or press Alt+Up and Alt+Down on the focused row. Changes are saved immediately.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Loading records…</value>
+  </data>
+  <data name="Empty" xml:space="preserve">
+    <value>There are no records to show.</value>
+  </data>
+  <data name="Row_NoName" xml:space="preserve">
+    <value>(no name)</value>
+  </data>
+  <data name="Row_Label" xml:space="preserve">
+    <value>{0}, position {1} of {2}</value>
+  </data>
+  <data name="Position_Empty" xml:space="preserve">
+    <value>No position stored</value>
+  </data>
+  <data name="Column_Move" xml:space="preserve">
+    <value>Move</value>
+  </data>
+  <data name="Action_DragHandle" xml:space="preserve">
+    <value>Drag to reorder</value>
+  </data>
+  <data name="Action_MoveUp" xml:space="preserve">
+    <value>Move {0} up</value>
+  </data>
+  <data name="Action_MoveDown" xml:space="preserve">
+    <value>Move {0} down</value>
+  </data>
+  <data name="Action_Normalize" xml:space="preserve">
+    <value>Normalize order</value>
+  </data>
+  <data name="Action_Dismiss" xml:space="preserve">
+    <value>Dismiss</value>
+  </data>
+  <data name="Select_Row" xml:space="preserve">
+    <value>Select {0}</value>
+  </data>
+  <data name="Select_All" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="Footer_Count" xml:space="preserve">
+    <value>{0} record(s)</value>
+  </data>
+  <data name="Footer_Selected" xml:space="preserve">
+    <value>{0} selected</value>
+  </data>
+  <data name="Status_AlreadyNormalized" xml:space="preserve">
+    <value>The order is already normalized (1 to {0}).</value>
+  </data>
+  <data name="Error_LoadTitle" xml:space="preserve">
+    <value>The records could not be loaded.</value>
+  </data>
+  <data name="Error_SaveTitle" xml:space="preserve">
+    <value>The order was not saved.</value>
+  </data>
+  <data name="Error_SaveNothing" xml:space="preserve">
+    <value>No write was confirmed. Waiting for the list to reload.</value>
+  </data>
+  <data name="Error_SavePartial" xml:space="preserve">
+    <value>Only {0} of {1} record(s) were updated before the error. Waiting for the list to reload. Then check the order and use “Normalize order” if needed.</value>
+  </data>
+  <data name="Error_ConflictTitle" xml:space="preserve">
+    <value>The list was changed in the meantime.</value>
+  </data>
+  <data name="Error_Conflict" xml:space="preserve">
+    <value>{0} record(s) changed position since the list was loaded, so nothing was saved. Wait for the list to reload before trying again.</value>
+  </data>
+  <data name="Error_Details" xml:space="preserve">
+    <value>Details: {0}</value>
+  </data>
+  <data name="Block_Title" xml:space="preserve">
+    <value>Reordering is not available.</value>
+  </data>
+  <data name="Block_missingOrderColumn" xml:space="preserve">
+    <value>The order column is not configured. In the form designer, open this subgrid's component settings and choose a Whole Number column for “Order column”.</value>
+  </data>
+  <data name="Block_readOnly" xml:space="preserve">
+    <value>This list is read-only.</value>
+  </data>
+  <data name="Block_partialData" xml:space="preserve">
+    <value>Only {0} of {1} records are loaded. Saving an order based on part of the list could leave it inconsistent. The control supports up to {2} records per list.</value>
+  </data>
+  <data name="Block_partialDataUnknown" xml:space="preserve">
+    <value>Not all records of this list are loaded ({0} shown). Saving an order based on part of the list could leave it inconsistent. The control supports up to {1} records per list.</value>
+  </data>
+  <data name="Block_filtered" xml:space="preserve">
+    <value>The list is filtered, so it may not show every record of the sequence. Clear the filter to reorder.</value>
+  </data>
+  <data name="Health_Irregular" xml:space="preserve">
+    <value>Some positions are empty or repeated.</value>
+  </data>
+  <data name="Health_Gaps" xml:space="preserve">
+    <value>Positions are not numbered 1 to {0}.</value>
+  </data>
+  <data name="Confirm_RenumberTitle" xml:space="preserve">
+    <value>Renumber the list?</value>
+  </data>
+  <data name="Confirm_RenumberText" xml:space="preserve">
+    <value>This list has empty or repeated positions. To apply the move, {0} record(s) will get a new position (1 to {1}), including records you did not move.</value>
+  </data>
+  <data name="Confirm_NormalizeTitle" xml:space="preserve">
+    <value>Normalize order?</value>
+  </data>
+  <data name="Confirm_NormalizeText" xml:space="preserve">
+    <value>{0} record(s) will be renumbered so the list goes from 1 to {1}, keeping the order currently shown.</value>
+  </data>
+  <data name="Confirm_Continue" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="Confirm_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Announce_Moved" xml:space="preserve">
+    <value>{0} moved to position {1} of {2}.</value>
+  </data>
+  <data name="Error_PlanChanged" xml:space="preserve">
+    <value>The list or its availability changed before writing started. Nothing was saved. Review the current list and try again.</value>
+  </data>
+  <data name="Error_Operation" xml:space="preserve">
+    <value>The operation could not be completed. Review the list before trying again.</value>
+  </data>
+  <data name="Error_RefreshTitle" xml:space="preserve">
+    <value>The saved order could not be confirmed.</value>
+  </data>
+  <data name="Error_Refresh" xml:space="preserve">
+    <value>Reordering is paused because fresh data has not been received. Writes may already have been saved. Use Refresh on the subgrid command bar; if loading continues, reopen the form. Do not repeat the move until the current list is shown.</value>
+  </data>
+  <data name="Error_RefreshChanged" xml:space="preserve">
+    <value>The refreshed list differs from the expected order. The current server data is shown. Review it before making another change.</value>
+  </data>
+  <data name="Status_Refreshed" xml:space="preserve">
+    <value>Fresh data has been received. Review the order before continuing.</value>
+  </data>
+  <data name="Grid_NavigationInstructions" xml:space="preserve">
+    <value>Use Up and Down to focus a row, Space to select it and Enter to open it. Tab reaches the related-record links in the active row; Enter opens a link. Escape returns to the row. Tab after the last link leaves the grid.</value>
+  </data>
+  <data name="Error_Open" xml:space="preserve">
+    <value>The record could not be opened. Try again; if the problem persists, check your access to the record.</value>
+  </data>
+  <data name="Block_filterUnknown" xml:space="preserve">
+    <value>The filter state could not be checked. Reordering is paused to avoid changing an incomplete sequence. Refresh the subgrid and try again.</value>
+  </data>
+  <data name="Block_tooManyRows" xml:space="preserve">
+    <value>This list contains {0} loaded records. Reordering supports at most {1}, even when all records are loaded.</value>
+  </data>
+</root>

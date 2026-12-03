@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control
+    namespace="novalogica"
+    constructor="OrderedRecordsGrid"
+    version="0.3.0"
+    display-name-key="Control_DisplayName"
+    description-key="Control_Description"
+    control-type="virtual"
+  >
+    <!--
+      Records and visible columns come from the view configured on the subgrid.
+      Quick find and the view selector are turned off on purpose: a search or a
+      different view would show only part of the sequence, which makes
+      drag-and-drop ambiguous. The subgrid command bar (New, Delete, ...) stays.
+    -->
+    <data-set
+      name="records"
+      display-name-key="Records_DisplayName"
+      description-key="Records_Description"
+      cds-data-set-options="displayCommandBar:true;displayViewSelector:false;displayQuickFind:false"
+    >
+      <!--
+        The maker maps this to the Whole Number column that stores the position.
+        The platform adds the chosen column to the dataset (alias = "orderColumn"),
+        even when it is not one of the view's visible columns.
+      -->
+      <property-set
+        name="orderColumn"
+        display-name-key="OrderColumn_DisplayName"
+        description-key="OrderColumn_Description"
+        of-type="Whole.None"
+        usage="bound"
+        required="true"
+      />
+    </data-set>
+
+    <!--
+      Show the up/down buttons at the end of each row. With "No" the list is
+      reordered by drag-and-drop only (keyboard users still have Alt+Arrow).
+      Enum instead of TwoOptions: a static Yes/No choice works reliably in the
+      form designer for dataset controls.
+    -->
+    <property
+      name="showMoveButtons"
+      display-name-key="ShowMoveButtons_DisplayName"
+      description-key="ShowMoveButtons_Description"
+      of-type="Enum"
+      usage="input"
+      required="true"
+      default-value="1"
+    >
+      <value name="yes" display-name-key="ShowMoveButtons_Yes">1</value>
+      <value name="no" display-name-key="ShowMoveButtons_No">0</value>
+    </property>
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="9.46.2" />
+      <resx path="strings/OrderedRecordsGrid.1033.resx" version="1.0.0" />
+      <resx path="strings/OrderedRecordsGrid.2070.resx" version="1.0.0" />
+    </resources>
+
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+    </feature-usage>
+  </control>
+</manifest>

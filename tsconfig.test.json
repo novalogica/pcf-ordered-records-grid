@@ -1,0 +1,10 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "module": "commonjs",
+        "types": ["jest", "node", "powerapps-component-framework"],
+        "isolatedModules": false
+    },
+    "include": ["tests/**/*.ts", "tests/**/*.tsx", "OrderedRecordsGrid/**/*.ts", "OrderedRecordsGrid/**/*.tsx"],
+    "exclude": ["node_modules", "out"]
+}
